@@ -122,11 +122,25 @@ Postman and Open Collection request collections.
 - [Eurostat SDMX RESTful Async SDMX 3.0 Structure queries API](https://apis.io/collections/eurostat/open-eurostat-sdmx-3-0-structure-queries-api/)
 - [Eurostat SDMX RESTful Async Statistics data queries API](https://apis.io/collections/eurostat/open-eurostat-statistics-data-queries-api/)
 
-#### Governance rules (1)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Eurostat Async Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-async-api-phrasing-overlay/)
+- [Eurostat Catalogue Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-catalogue-queries-api-phrasing-overlay/)
+- [Eurostat Sdmx 2 1 Data Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-sdmx-2-1-data-queries-api-phrasing-overlay/)
+- [Eurostat Sdmx 2 1 Navigation Structure Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-sdmx-2-1-navigation-structure-queries-api-phrasing-overlay/)
+- [Eurostat Sdmx 2 1 Structure Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-sdmx-2-1-structure-queries-api-phrasing-overlay/)
+- [Eurostat Sdmx 3 0 Data Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-sdmx-3-0-data-queries-api-phrasing-overlay/)
+- [Eurostat Sdmx 3 0 Structure Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-sdmx-3-0-structure-queries-api-phrasing-overlay/)
+- [Eurostat Statistics Data Queries Api Phrasing Overlay](https://apis.io/overlays/eurostat/eurostat-statistics-data-queries-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Eurostat — jsonschema rules](https://apis.io/rules/eurostat/eurostat-jsonschema-spectral-rules/)
+- [Eurostat API Rules](https://apis.io/rules/eurostat/eurostat-rules/)
 
 #### Security (1)
 
@@ -159,23 +173,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://ec.europa.eu/eurostat)
 - [Documentation](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction)
 - [Pricing](https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction)
+- [Support](https://ec.europa.eu/eurostat/help)
 - [Blog](https://ec.europa.eu/eurostat/news/news-articles)
+- [Terms of service](https://commission.europa.eu/legal-notice_en)
+- [Privacy policy](https://commission.europa.eu/privacy-policy-websites-managed-european-commission_en)
 - [Status](https://ec.europa.eu/eurostat/help/maintenance-information)
 
 ## API Evangelist rating
 
-**Kin Score 29.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 43.2 |
+| Discoverability | 67.9 |
+| Contract quality | 52.2 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 15.8 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 21.3 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 26.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -198,8 +215,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Government & Public Sector
+**Regulatory alignment 3.9** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eurostat/](https://apis.io/providers/eurostat/).
 
